@@ -15,6 +15,7 @@
 |---|---|
 | Minecraft | 1.8 – 1.8.9 |
 | Mod version | `${version}` |
+| Mod Loader | Minecraft Forge (Required) |
 | Mod ID | `libreanimations` |
 
 ## Installation
@@ -61,4 +62,5 @@ See the repository for license information.
 
 <p align="center">
   <a href="https://github.com/uv1c/LibreAnimations">GitHub Repository</a>
+  <a href="https://files.minecraftforge.net/net/minecraftforge/forge/"> Minecraft Forge</a>
 </p>
