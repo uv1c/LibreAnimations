@@ -61,5 +61,5 @@ See the repository for license information.
 </p>
 
 <p align="center">
-  <a href="https://github.com/uv1c/LibreAnimations">GitHub Repository</a | <a href="https://files.minecraftforge.net/net/minecraftforge/forge/"> Minecraft Forge</a>
+  <a href="https://github.com/uv1c/LibreAnimations">GitHub Repository</a> | <a href="https://files.minecraftforge.net/net/minecraftforge/forge/"> Minecraft Forge</a>
 </p>
