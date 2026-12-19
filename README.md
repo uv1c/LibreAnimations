@@ -56,7 +56,7 @@ See the repository for license information.
 ---
 
 <p align="center">
-  Made for fans of the classic Minecraft 1.7 animations.
+  Made for fans of the Minecraft 1.7 animations and old features.
 </p>
 
 <p align="center">
