@@ -2,7 +2,7 @@
 
 **LibreAnimations** is a Minecraft client-side mod that brings back the classic 1.7-style animations and introduces client tweaks for Minecraft Java Edition 1.8.x.
 
-**LibreAnimations** aims to bring Minecraft 1.7 animations and features to 1.8.X, offering a lightweight, bloat-free experience without the unnecessary extras found in mods like OldAnimationsMod.
+The mod aims to bring Minecraft 1.7 animations and features to 1.8.X, offering a lightweight, bloat-free experience without the unnecessary extras found in mods like OldAnimationsMod.
 
 ## Features
 
