@@ -14,8 +14,8 @@
 | Component | Version |
 |---|---|
 | Minecraft | 1.8 – 1.8.9 |
-| Mod version | `${version}` |
 | Mod Loader | Minecraft Forge (Required) |
+| Mod version | `${version}` |
 | Mod ID | `libreanimations` |
 
 ## Installation
